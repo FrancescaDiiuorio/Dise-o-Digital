@@ -1,0 +1,41 @@
+body{
+    background-color: aliceblue;
+    text-align: center;
+}
+
+h1{
+    background-color: #5074ed;
+}
+
+h2{
+    color: rgba(3, 3, 133, 0.722);
+    background-color: rgb(115, 179, 232);
+    text-align: center;
+}
+
+h3{
+    color: rgb(0, 64, 255);
+    text-decoration: underline;
+}
+
+p{
+    background-color:rgb(196, 231, 244);
+}
+
+#author{
+    color:rgb(236, 101, 124);
+    background-color: rgb(248, 233, 236);
+}
+
+#social{
+    color: white;
+    background-color: #5074ed;
+}
+
+strong{
+    color: orange;
+}
+
+em{
+    color: rgb(46, 226, 151);
+}
